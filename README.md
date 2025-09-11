@@ -1,5 +1,11 @@
 # 🚀 Be A Man 1.1 — Custom Webserver on AWS EC2
 
+![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazon-aws&logoColor=white)
+![EC2](https://img.shields.io/badge/Service-EC2-blue?logo=amazon-aws&logoColor=white)
+![Apache](https://img.shields.io/badge/WebServer-Apache-red?logo=apache&logoColor=white)
+![HTML](https://img.shields.io/badge/Frontend-HTML5-green?logo=html5&logoColor=white)
+![Status](https://img.shields.io/badge/Challenge-1.1-success?logo=github)
+
 This guide walks you through creating a **custom webserver** hosted on an AWS EC2 instance.  
 Follow each step carefully and you’ll have your own running webserver serving your custom HTML.
 
