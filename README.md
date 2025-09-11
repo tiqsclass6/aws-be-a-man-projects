@@ -1,4 +1,4 @@
-# 🚀 Be A Man 1.1 — Custom Webserver on AWS EC2
+# 🚀 Be A Man 1.2 — Custom Webserver on AWS EC2
 
 This guide walks you through creating a **custom webserver** hosted on an AWS EC2 instance.  
 Follow each step carefully and you’ll have your own running webserver serving your custom HTML.
@@ -7,17 +7,15 @@ Follow each step carefully and you’ll have your own running webserver serving 
 
 ## 📘 Task
 
-### HW - Be A Man Challenge 1.1 (10 pts)  
+### HW - Be A Man Challenge 1.2 (10 pts)  
 
 - Must be in a **GitHub repo link**  
-- Customize your web server to display the following:  
+- Modify currently running web server from 1.1 to add the following lines:  
 
   ```plaintext
-  “I, <insert name here>, thank Theo and <insert group leader name here>, for teaching me about EC2s in AWS. One step closer to escaping Keisha!
-  With this class, I will net <insert dollar amount> per year!”
+  "I found my wife on a party yacht in *insert location here*! Her name is *insert name here*!"
+  Include a picture of the woman you will have 5 sons by after making your cloud money”
   ```
-
-- Include a picture of the **destination you will go to after making your cloud money**.  
 
 ---
 
@@ -37,8 +35,8 @@ Follow each step carefully and you’ll have your own running webserver serving 
 
 ### Security Group Details
 
-- **Name:** `be-a-man-1.1`  
-- **Description:** `be-a-man-1.1`  
+- **Name:** `be-a-man-1.2`  
+- **Description:** `be-a-man-1.2`  
 - **VPC:** Default (leave as default VPC)  
 
 ### Inbound Rules
@@ -54,7 +52,7 @@ Follow each step carefully and you’ll have your own running webserver serving 
 ### Tags (Optional)
 
 - **Key:** `name`  
-- **Value:** `be-a-man-1.1`
+- **Value:** `be-a-man-1.2`
 
 Click **Create security group**.
 
@@ -73,7 +71,7 @@ Click **Create security group**.
 
 ### Instance Details
 
-- **Name:** `aws-be-a-man-1.1`  
+- **Name:** `aws-be-a-man-1.2`  
 - **Application and OS Image (AMI):** Leave as default (Amazon Linux 2 recommended)  
 
    ![launch-instance-details-pt1](/Screenshots/launch-instance-details-pt1.jpg)
@@ -92,7 +90,7 @@ Click **Create security group**.
 - **Network:** Default VPC  
 - **Subnet:** Default (No preference – Default subnet availability zone)  
 - **Auto-assign Public IP:** Enabled  
-- **Firewall (Security Groups):** Select **Existing Security Group** → choose **`be-a-man-1.1`**
+- **Firewall (Security Groups):** Select **Existing Security Group** → choose **`be-a-man-1.2`**
 
 ### Storage
 
@@ -233,7 +231,7 @@ Click **Launch instance** on the right-hand side.
    http://<your-public-dns>
    ```
 
-3. 🎉 **Be A Man 1.1 - WebServer**
+3. 🎉 **Class 7 - Be A Man 1.1 - WebServer**
 
    ![aws-be-a-man-1.1.jpg](/Screenshots/be-a-man-1.1.jpg)
 
@@ -252,11 +250,14 @@ Sometimes you need to **update the HTML** of your running webserver without crea
    - **Source:** `0.0.0.0/0`
    - **Description:** `SSH`
 
+    ![edit-inbound-rules](/Screenshots/edit-inbound-rules.jpg)
+
 2. Go to your **Instance details** in the AWS Console.
    - Click **Connect**
    - Leave settings as default and click **Connect** again
 
-   ![edit-inbound-rules](/Screenshots/edit-inbound-rules.jpg)
+    ![ec2-instance-console1](/Screenshots/ec2-instance-console1.jpg)
+    ![ec2-instance-console2](/Screenshots/ec2-instance-console2.jpg)
 
 3. The Linux console will open. Type:  
 
@@ -379,7 +380,7 @@ Sometimes you need to **update the HTML** of your running webserver without crea
    ```
 
 1. Go back to your WebServer tab and refresh the page.
-1. 🎉 **Be A Man 1.2 - WebServer**
+1. 🎉 **Class 7 - Be A Man 1.2 - WebServer**
 
    ![be-a-man-1.2.jpg](/Screenshots/be-a-man-1.2.jpg)
 
@@ -433,16 +434,25 @@ If your webserver doesn’t load:
 
 ## 📝 Summary
 
-This guide showed how to build a **custom webserver** on AWS EC2:  
+This guide showed how to build and update a **custom webserver** on AWS EC2:  
 
-- Create a security group (`be-a-man-1.1`)  
-- Launch an instance (`aws-be-a-man-1.1`)  
-- Add a user data script to install Apache + HTML  
-- Verify and access via Public DNS  
-- Customize HTML content with gratitude message + destination image  
-- Troubleshoot with SG rules, Apache, and logs  
+- **Be A Man 1.1**
+  - Create a security group (`be-a-man-1.1`)  
+  - Launch an instance (`aws-be-a-man-1.1`)  
+  - Add a user data script to install Apache + HTML  
+  - Verify and access via Public DNS  
+  - Customize HTML content with a gratitude message and destination image  
 
-👉 Completing this challenge means you’ve built and customized a **live webserver in the cloud** — the first step in the **Be A Man 1.1 journey**.
+- **Be A Man 1.2**
+  - Update the running EC2 webserver using SSH and Vim  
+  - Replace the original HTML with new deliverables (wife, yacht, motivation, next objective)  
+  - Refresh the page to confirm changes are live  
+
+- **General Skills**
+  - Troubleshoot using security group rules, Apache service status, and cloud-init logs  
+  - Maintain and update a live webserver instead of only deploying once  
+
+👉 Completing these challenges means you’ve not only built but also **maintained and customized a live webserver in the cloud** — essential skills in the **Be A Man journey**.  
 
 ---
 
