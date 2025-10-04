@@ -58,7 +58,7 @@ Downloads/scripts_chocolatey/
 
 ```bash
 # Show only Desktop as the current working directory
-cd ~/Desktop
+cd ~/Downloads
 
 # Change into the project folder and list contents
 cd scripts_chocolatey
