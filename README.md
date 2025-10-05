@@ -65,6 +65,32 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ---
 
+## [🌐 Branch: Be A Man 3.1](https://github.com/tiqsclass6/aws-be-a-man-projects/tree/be-a-man-3.1)
+
+### HW - Be A Man Challenge 3.1 (10 pts)
+
+- **Must be in a GitHub repo link**
+- Using **Git Bash** or **Command**, point the command line to “see” only your **Desktop**.
+- From there, **list the folder + subfolder contents** of:
+  - **Windows:** `scripts_chocolatey`
+- **Take a screenshot** of your terminal output and **upload** it to your repo.
+
+---
+
+## [🌐 Branch: Be A Man 3.2](https://github.com/tiqsclass6/aws-be-a-man-projects/tree/be-a-man-3.2)
+
+### HW - Be A Man Challenge 3.2 (10 pts)
+
+- **Must be in a GitHub repo link**
+- Create a **walkthrough of how to complete a git merge request** (Pull Request), including:
+  - Step-by-step instructions
+  - **Screenshots** of:
+    - The opened PR
+    - The successful merge
+    - The updated content on `main`
+
+---
+
 ## 📝 Summary
 
 Through these challenges, you will learn how to:
@@ -74,6 +100,8 @@ Through these challenges, you will learn how to:
 - Connect to a live instance and update it in real time  
 - Troubleshoot AWS instances with security groups, Apache service, and logs  
 - Build confidence in maintaining a **live cloud service**  
+- Scale infrastructure using multi-region Terraform deployments  
+- Perform Git operations including listing, branching, and pull requests  
 
 👉 Completing these tasks is the **first step in the Be A Man journey**.
 
@@ -83,4 +111,3 @@ Through these challenges, you will learn how to:
 
 - **Author:** T.I.Q.S.  
 - **Group Leader:** John Sweeney  
-- Special thanks to Theo, Aaron McDonald, Inconformista Roberto, and the loyal Knights for guidance.
