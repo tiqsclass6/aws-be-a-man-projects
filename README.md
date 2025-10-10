@@ -1,12 +1,17 @@
 # Be A Man Projects — Challenges
 
-![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazon-aws&logoColor=white)
-![EC2](https://img.shields.io/badge/Service-EC2-blue?logo=amazon-aws&logoColor=white)
-![Apache](https://img.shields.io/badge/WebServer-Apache-red?logo=apache&logoColor=white)
-![HTML](https://img.shields.io/badge/Frontend-HTML5-green?logo=html5&logoColor=white)
-![Status](https://img.shields.io/badge/Challenge-1.1%20%7C%201.2-success?logo=github)
+![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazon-aws\&logoColor=white)
+![EC2](https://img.shields.io/badge/Service-EC2-blue?logo=amazon-aws\&logoColor=white)
+![Apache](https://img.shields.io/badge/WebServer-Apache-red?logo=apache\&logoColor=white)
+![HTML](https://img.shields.io/badge/Frontend-HTML5-green?logo=html5\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Branching-yellow?logo=git\&logoColor=white)
 
-This repository contains the first two **Be A Man challenges (1.1 and 1.2)**.  
+![Status 1.1](https://img.shields.io/badge/Challenge-1.1-success?logo=github)
+![Status 1.2](https://img.shields.io/badge/Challenge-1.2-success?logo=github)
+![Status 3.1](https://img.shields.io/badge/Challenge-3.1-in--progress?logo=github)
+![Status 3.2](https://img.shields.io/badge/Challenge-3.2-in--progress?logo=github)
+
+This repository contains multiple **Be A Man challenges (1.1, 1.2, 3.1, and 3.2)**.
 Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ---
@@ -15,20 +20,22 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ### Purpose
 
-- Deploy a **custom webserver** on AWS EC2
-- Create a security group with inbound HTTP
-- Launch an EC2 instance (`aws-be-a-man-1.1`)
-- Use a user data script to:
-  - Install Apache
-  - Fetch EC2 metadata
-  - Serve a custom HTML page
+* Deploy a **custom webserver** on AWS EC2
+* Create a security group with inbound HTTP
+* Launch an EC2 instance (`aws-be-a-man-1.1`)
+* Use a user data script to:
+
+  * Install Apache
+  * Fetch EC2 metadata
+  * Serve a custom HTML page
 
 ### Tasker 1
 
 ### HW - Be A Man Challenge 1.1 (10 pts)
 
-- Must be in a GitHub repo link  
-- Customize the web server to say:
+* Must be in a GitHub repo link
+
+* Customize the web server to say:
 
   ```plaintext
   “I, <insert name here>, thank Theo and <insert group leader name here>,
@@ -36,7 +43,7 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
   With this class, I will net <insert dollar amount> per year!”
   ```
 
-- Include a picture of the **destination you will go to after making your cloud money**
+* Include a picture of the **destination you will go to after making your cloud money**
 
 ---
 
@@ -44,24 +51,25 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ### Repurpose
 
-- Build on **Be A Man 1.1**
-- Connect to the **running EC2 instance** via SSH
-- Use **Vim** to edit `/var/www/html/index.html`
-- Add additional deliverables (wife, yacht, motivation)
+* Build on **Be A Man 1.1**
+* Connect to the **running EC2 instance** via SSH
+* Use **Vim** to edit `/var/www/html/index.html`
+* Add additional deliverables (wife, yacht, motivation)
 
 ### Tasker 2
 
 ### HW - Be A Man Challenge 1.2 (10 pts)
 
-- Must be in a GitHub repo link  
-- Modify the currently running web server from 1.1 to add:
+* Must be in a GitHub repo link
+
+* Modify the currently running web server from 1.1 to add:
 
   ```plaintext
   "I found my wife on a party yacht in <insert location here>! 
   Her name is <insert name here>!"
   ```
 
-- Include a picture of the **woman you will have 5 sons by after making your cloud money**
+* Include a picture of the **woman you will have 5 sons by after making your cloud money**
 
 ---
 
@@ -69,11 +77,12 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ### HW - Be A Man Challenge 3.1 (10 pts)
 
-- **Must be in a GitHub repo link**
-- Using **Git Bash** or **Command**, point the command line to “see” only your **Desktop**.
-- From there, **list the folder + subfolder contents** of:
-  - **Windows:** `scripts_chocolatey`
-- **Take a screenshot** of your terminal output and **upload** it to your repo.
+* **Must be in a GitHub repo link**
+* Using **Git Bash** or **Command**, point the command line to “see” only your **Desktop**.
+* From there, **list the folder + subfolder contents** of:
+
+  * **Windows:** `scripts_chocolatey`
+* **Take a screenshot** of your terminal output and **upload** it to your repo.
 
 ---
 
@@ -81,13 +90,15 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ### HW - Be A Man Challenge 3.2 (10 pts)
 
-- **Must be in a GitHub repo link**
-- Create a **walkthrough of how to complete a git merge request** (Pull Request), including:
-  - Step-by-step instructions
-  - **Screenshots** of:
-    - The opened PR
-    - The successful merge
-    - The updated content on `main`
+* **Must be in a GitHub repo link**
+* Create a **walkthrough of how to complete a git merge request** (Pull Request), including:
+
+  * Step-by-step instructions
+  * **Screenshots** of:
+
+    * The opened PR
+    * The successful merge
+    * The updated content on `main`
 
 ---
 
@@ -95,13 +106,14 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 Through these challenges, you will learn how to:
 
-- Launch and configure a **custom webserver** on AWS EC2  
-- Serve personalized content through Apache and HTML  
-- Connect to a live instance and update it in real time  
-- Troubleshoot AWS instances with security groups, Apache service, and logs  
-- Build confidence in maintaining a **live cloud service**  
-- Scale infrastructure using multi-region Terraform deployments  
-- Perform Git operations including listing, branching, and pull requests  
+* Launch and configure a **custom webserver** on AWS EC2
+* Serve personalized content through Apache and HTML
+* Connect to a live instance and update it in real time
+* Troubleshoot AWS instances with security groups, Apache service, and logs
+* Build confidence in maintaining a **live cloud service**
+* Scale infrastructure using multi-region Terraform deployments
+* Perform Git operations including listing, branching, and pull requests
+* Practice Git merge workflows with pull requests and screenshots
 
 👉 Completing these tasks is the **first step in the Be A Man journey**.
 
@@ -109,5 +121,5 @@ Through these challenges, you will learn how to:
 
 ## ✍️ Authors & Acknowledgments
 
-- **Author:** T.I.Q.S.  
-- **Group Leader:** John Sweeney  
+* **Author:** T.I.Q.S.
+* **Group Leader:** John Sweeney
