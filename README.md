@@ -1,17 +1,18 @@
 # Be A Man Projects — Challenges
 
-![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazon-aws\&logoColor=white)
-![EC2](https://img.shields.io/badge/Service-EC2-blue?logo=amazon-aws\&logoColor=white)
-![Apache](https://img.shields.io/badge/WebServer-Apache-red?logo=apache\&logoColor=white)
-![HTML](https://img.shields.io/badge/Frontend-HTML5-green?logo=html5\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Branching-yellow?logo=git\&logoColor=white)
+![AWS](https://img.shields.io/badge/Cloud-AWS-orange?logo=amazon-aws&logoColor=white)
+![EC2](https://img.shields.io/badge/Service-EC2-blue?logo=amazon-aws&logoColor=white)
+![Apache](https://img.shields.io/badge/WebServer-Apache-red?logo=apache&logoColor=white)
+![HTML](https://img.shields.io/badge/Frontend-HTML5-green?logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Branching-yellow?logo=git&logoColor=white)
 
 ![Status 1.1](https://img.shields.io/badge/Challenge-1.1-success?logo=github)
 ![Status 1.2](https://img.shields.io/badge/Challenge-1.2-success?logo=github)
 ![Status 3.1](https://img.shields.io/badge/Challenge-3.1-in--progress?logo=github)
 ![Status 3.2](https://img.shields.io/badge/Challenge-3.2-in--progress?logo=github)
+![Status 4.1](https://img.shields.io/badge/Challenge-4.1-active?logo=github)
 
-This repository contains multiple **Be A Man challenges (1.1, 1.2, 3.1, and 3.2)**.
+This repository contains multiple **Be A Man challenges (1.1, 1.2, 3.1, 3.2, and 4.1)**.
 Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ---
@@ -102,6 +103,24 @@ Each challenge is tracked in its own branch with unique deliverables and tasks.
 
 ---
 
+## [🌐 Branch: Be A Man 4.1](https://github.com/tiqsclass6/aws-be-a-man-projects/tree/be-a-man-4.1)
+
+### Tasker 4
+
+### HW - Be A Man Challenge 4.1 (15 pts)
+
+* Must be in a GitHub repo link
+* Include:
+  * **Terraform files** for VPC, subnets, firewall rules, and VMs
+  * **Custom startup scripts** for each region
+  * **Screenshots** of successful `terraform apply` and running instances
+* Demonstrate region-specific firewall access (e.g., `Iowa → São Paulo → Tokyo` path)
+* Web server must display:
+  * Personalized **message**, **mascot**, and **dream home image**
+* Showcase working **VPC connectivity and secure access path**
+
+---
+
 ## 📝 Summary
 
 Through these challenges, you will learn how to:
@@ -114,8 +133,9 @@ Through these challenges, you will learn how to:
 * Scale infrastructure using multi-region Terraform deployments
 * Perform Git operations including listing, branching, and pull requests
 * Practice Git merge workflows with pull requests and screenshots
+* **Automate and secure infrastructure** using Terraform for multi-region design
 
-👉 Completing these tasks is the **first step in the Be A Man journey**.
+👉 Completing these tasks is the **next step in the Be A Man journey** toward mastering cloud automation.
 
 ---
 
